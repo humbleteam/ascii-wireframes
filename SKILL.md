@@ -100,6 +100,7 @@ Use this legend consistently within one response, so the variants are easy to co
 - Section divider inside a frame: a full-width row of `-`
 - Secondary button: `[ Label ]`
 - Primary or CTA button: `[[ Label ]]`
+- Text link: `_Label_`, for example `_Forgot password?_` or `_Compare plans_` - plain text with no mark reads as static copy, and borrowing `[ Label ]` would draw a button where the screen has none
 - Text input: `[.....................]`
 - Checkbox unchecked / checked: `[ ]` / `[x]`
 - Radio unselected / selected: `( )` / `(o)`

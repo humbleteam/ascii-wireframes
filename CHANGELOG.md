@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.17.0] - 2026-12-01
+
+- New legend item: a text link is `_Label_`. The legend had buttons and no link, so "Forgot password?" or "Compare plans" either went unmarked and read as static copy, or borrowed `[ Label ]` under the fallback rule and drew a button the screen does not have - which changes the hierarchy being judged. Underscores stay distinct from `*asterisks*` (active nav). README's legend list and symbols FAQ updated to match.
+
 ## [1.16.0] - 2026-11-26
 
 - New failure-mode row: a request naming several separate screens at once. The skill asks which screen goes first and takes the rest one at a time, since each screen has its own job and three screens of variants cannot be compared as one set. Steps of one flow that share a job stay one request.
