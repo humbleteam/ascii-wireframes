@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.18.0] - 2026-12-06
+
+- New failure-mode row: a change to one variant before any pick ("move the CTA in V2 to the top"). Step 5 covered a selection and nothing covered a revision, so the reply could resend every variant or renumber the set. Now only the changed variant is redrawn, with its label, width and legend kept, and the closing question is asked again. A change that turns it into another variant's bet is named as a duplicate, a merge of two variants becomes a new `V<next>`, and color, font or copy changes wait for html-mockup. README gains a matching FAQ answer.
+
 ## [1.17.0] - 2026-12-01
 
 - New legend item: a text link is `_Label_`. The legend had buttons and no link, so "Forgot password?" or "Compare plans" either went unmarked and read as static copy, or borrowed `[ Label ]` under the fallback rule and drew a button the screen does not have - which changes the hierarchy being judged. Underscores stay distinct from `*asterisks*` (active nav). README's legend list and symbols FAQ updated to match.
