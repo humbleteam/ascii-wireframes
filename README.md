@@ -129,6 +129,40 @@ Leads with one task and its context, so a user lands already inside the thing th
 
 Which variant(s) should move forward?
 
+A change asked for before any pick comes back as that one variant, redrawn under its own
+label at the same width, then the closing question again. Prompt, after the three above:
+"In V1, add a filter for Design, Eng and PM above the list." V2 and V3 are not sent again,
+because they did not change and a full resend makes you hunt for the difference. The line
+under V1 stays as it was: a filter changes how the list is narrowed, not what the screen
+leads with.
+
+**V1 - Today's tasks first**
+
+```
++------------------------------------------------------------+
+| (menu)  TaskFlow                    (search) (bell) (AB)   |
++------------------------------------------------------------+
+| Today - Tue Jul 14                          [[ + Task ]]   |
+| *All*   Design   Eng   PM                                  |
+| ---------------------------------------------------------- |
+| [ ] Ship pricing page copy      9:00am   Design    High    |
+| [ ] Review PR #482              11:30am  Eng       Med     |
+| [x] Sync with client onboarding 1:00pm   PM        Low     |
+| [ ] Draft Q3 roadmap            3:00pm   PM        Med     |
+|                                                            |
+| Up next: 4 tasks tomorrow, 2 overdue                       |
++------------------------------------------------------------+
+```
+
+Leads with what's due today, so the first thing a user sees is what to act on right now.
+
+Which variant(s) should move forward?
+
+The filter is drawn as tabs with the active one in `*asterisks*`, the legend's mark for an
+active tab, rather than a new symbol invented for this one request. Had the change made V1
+lead with the project board instead, the reply would say it now duplicates V2 and ask which
+to keep.
+
 Picking one ends the sketching phase. The reply hands the wireframe on and separates what
 it states from what it only stands in for, because the next skill treats a count as a
 contract:

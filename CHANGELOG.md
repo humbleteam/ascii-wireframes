@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.19.0] - 2026-12-11
+
+- README Example output gains a worked example for changing one variant before picking: "add a filter for Design, Eng and PM above the list" on V1 returns V1 alone, under its own label at the same 62-character width, with the filter drawn as tabs in the existing legend, the line under it unchanged because what the variant leads with did not move, and the closing question asked again. V2 and V3 are not resent. The 1.18.0 failure-mode row and FAQ described this reply; nothing showed one.
+
 ## [1.18.0] - 2026-12-06
 
 - New failure-mode row: a change to one variant before any pick ("move the CTA in V2 to the top"). Step 5 covered a selection and nothing covered a revision, so the reply could resend every variant or renumber the set. Now only the changed variant is redrawn, with its label, width and legend kept, and the closing question is asked again. A change that turns it into another variant's bet is named as a duplicate, a merge of two variants becomes a new `V<next>`, and color, font or copy changes wait for html-mockup. README gains a matching FAQ answer.
