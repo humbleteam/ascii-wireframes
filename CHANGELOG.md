@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.20.0] - 2026-12-16
+
+- New failure-mode row: variants asked for by style alone ("a minimal one and a bold one", "a light and a dark version"). Step 2 rejects a restyle as a hypothesis, but nothing said what the reply does when the request itself is for restyles, so it could draw one structure twice under two labels. Now it says in one line that the sketch carries no color, type or tone, and asks one question: different layout directions now, or the existing layout taken to html-mockup in both styles. A request mixing layouts and a style gets the layouts plus one line that the style is picked up in html-mockup. README gains a matching FAQ answer.
+
 ## [1.19.0] - 2026-12-11
 
 - README Example output gains a worked example for changing one variant before picking: "add a filter for Design, Eng and PM above the list" on V1 returns V1 alone, under its own label at the same 62-character width, with the filter drawn as tabs in the existing legend, the line under it unchanged because what the variant leads with did not move, and the closing question asked again. V2 and V3 are not resent. The 1.18.0 failure-mode row and FAQ described this reply; nothing showed one.
